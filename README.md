@@ -1,3 +1,5 @@
+
+
 Deprecated
 ==========
 This app is deprecated, the following app is supported:
@@ -41,9 +43,9 @@ Install
 - Extract all files to owncloud/apps/ocusagecharts
 - Login as administrator on your owncloud instance
 - Press Apps in the menu
-- Select "Charts" app in the menu
-- Enable app "Charts"
-- App is installed, check menu for "Charts"
+- Select "ocUsageCharts" app in the menu
+- Enable app "ocUsageCharts"
+- App is installed, check menu for "ocUsageCharts"
 
 Product reference
 =================
