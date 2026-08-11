@@ -40,7 +40,7 @@ class ChartUsageHelper
      */
     public function getChartUsage(User $user, $repository, ChartConfig $chartConfig)
     {
-        if ( $user->isAdminUser($user->getSignedInUsername()) )
+        if ( $user->isAdmin() )
         {
             $data = $repository->findAllPerMonth();
         }
